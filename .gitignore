@@ -42,3 +42,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+lib/utils/noti_service.json
+.env
+lib/utils/noti_service.json
